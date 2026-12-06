@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Mona Trends</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">We're happy to help you find your style</div>
+  <header class="navbar">
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <a class="logo" href="index.html">MONA TRENDS<span>FASHION & ACCESSORIES</span></a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="index.html#collections">Collections</a><a class="active" href="contact.html">Contact</a></nav>
+    <div class="nav-actions"><a href="shop.html">Shop ↗</a></div>
+  </header>
+  <section class="page-banner"><span class="eyebrow">Questions or styling help?</span><h1>Get in touch</h1><p>Send us a message and we'll get back to you.</p></section>
+  <main class="section">
+    <div class="section-heading"><span class="eyebrow">We'd love to hear from you</span><h2>Contact Mona Trends</h2><p>For product details, availability and order questions.</p></div>
+    <div class="form-wrap">
+      <form class="form" onsubmit="sendMessage(event)">
+        <label>Your name<input name="name" required placeholder="Enter your name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="Enter your email"></label>
+        <label>Your message<textarea name="message" required placeholder="How can we help?"></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="notice" id="formNotice"></p>
+      </form>
+    </div>
+  </main>
+  <footer class="footer"><span>© 2026 Mona Trends</span><a href="shop.html">Explore the collection</a></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

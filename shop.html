@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Mona Trends</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">A fresh edit for your everyday style</div>
+  <header class="navbar">
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <a class="logo" href="index.html">MONA TRENDS<span>FASHION & ACCESSORIES</span></a>
+    <nav class="nav-links"><a href="index.html">Home</a><a class="active" href="shop.html">Shop</a><a href="index.html#collections">Collections</a><a href="contact.html">Contact</a></nav>
+    <div class="nav-actions"><a href="#" onclick="openCart();return false;">Bag (<span class="cart-count">0</span>)</a></div>
+  </header>
+  <section class="page-banner"><span class="eyebrow">Curated for you</span><h1>The Collection</h1><p>Find the pieces that feel like you.</p></section>
+  <main class="section">
+    <div class="toolbar">
+      <div><span class="eyebrow">Explore the edit</span><h2 style="margin:8px 0">Shop all styles</h2></div>
+      <select id="categoryFilter" onchange="loadProducts()">
+        <option>All</option><option>Dresses</option><option>Bags</option><option>Heels</option><option>Sandals</option><option>Sneakers</option><option>Boots</option>
+      </select>
+      <input id="searchInput" oninput="loadProducts()" placeholder="Search products...">
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+  <footer class="footer"><span>© 2026 Mona Trends</span><a href="contact.html">Contact</a></footer>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-top"><strong>Your shopping bag</strong><button onclick="openCart()">×</button></div>
+    <div id="cartItems"></div><p><strong>Total: <span id="cartTotal">Rs. 0</span></strong></p>
+    <form onsubmit="checkout(event)">
+      <input name="customerName" placeholder="Your full name" required><input name="phone" placeholder="Phone number" required>
+      <input name="address" placeholder="Delivery address" required>
+      <button class="btn" type="submit">Place order · Cash on delivery</button>
+    </form>
+  </aside>
+  <script src="js/main.js"></script>
+</body>
+</html>

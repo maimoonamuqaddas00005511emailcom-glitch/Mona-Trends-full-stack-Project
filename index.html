@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mona Trends | Fashion & Accessories</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Complimentary delivery on selected orders · Discover your new look</div>
+  <header class="navbar">
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <a class="logo" href="index.html">MONA TRENDS<span>FASHION & ACCESSORIES</span></a>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Home</a><a href="shop.html">Shop</a><a href="#collections">Collections</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions"><a href="shop.html" aria-label="Shop">⌕</a><a href="#" onclick="openCart();return false;">Bag (<span class="cart-count">0</span>)</a></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">The new season edit</span>
+        <h1>Style that<br>speaks for you.</h1>
+        <p>Explore thoughtfully selected dresses, bags and shoes made to bring a little extra elegance to every day.</p>
+        <a class="btn" href="shop.html">Shop the collection</a>
+      </div>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="section-heading"><span class="eyebrow">Find your signature</span><h2>Shop by collection</h2><p>Pieces for every plan, mood and moment.</p></div>
+      <div class="category-grid">
+        <a class="category-card" href="shop.html"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85" alt="Dresses"><div>Dresses ↗</div></a>
+        <a class="category-card" href="shop.html"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85" alt="Bags"><div>Bags ↗</div></a>
+        <a class="category-card" href="shop.html"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=85" alt="Shoes"><div>Shoes ↗</div></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><span class="eyebrow">A little something special</span><h2>Featured favourites</h2><p>Explore the latest pieces selected for your wardrobe.</p></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div style="text-align:center"><a class="btn btn-outline" href="shop.html">View all products</a></div>
+    </section>
+
+    <section class="story">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Fashion collection">
+      <div class="story-copy"><span class="eyebrow">Elegance in every detail</span><h2>Make every look yours.</h2><p>From everyday essentials to occasion-ready favourites, discover styles that help you express yourself with confidence.</p><a class="btn" href="shop.html">Explore now</a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="index.html">MONA TRENDS<span>FASHION & ACCESSORIES</span></a><span>© 2026 Mona Trends. All rights reserved.</span><a href="contact.html">Get in touch</a></footer>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-top"><strong>Your shopping bag</strong><button onclick="openCart()">×</button></div>
+    <div id="cartItems"></div><p><strong>Total: <span id="cartTotal">Rs. 0</span></strong></p>
+    <form onsubmit="checkout(event)">
+      <input name="customerName" placeholder="Your full name" required>
+      <input name="phone" placeholder="Phone number" required>
+      <input name="address" placeholder="Delivery address" required>
+      <button class="btn" type="submit">Place order · Cash on delivery</button>
+    </form>
+  </aside>
+  <script src="js/main.js"></script>
+</body>
+</html>
